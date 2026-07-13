@@ -1,0 +1,24 @@
+# ftransfer — Git ignore rules
+
+# Compiled object files
+src/*.o
+
+# Test binaries
+tests/test_integrity
+tests/test_compression
+tests/test_protocol
+tests/test_server_client
+
+# Main binary
+ftransfer_c
+
+# Dependency tracking
+.depend
+
+# Temporary / partial transfer files
+*.part
+
+# Editor artefacts
+*.swp
+*.swo
+.DS_Store
